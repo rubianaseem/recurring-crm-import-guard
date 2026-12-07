@@ -73,7 +73,7 @@ def main(argv=None) -> int:
                     model = get_client()
                     r = P.plan(a.target, hubspot_base=srv.url, salesforce_base=srv.url, sandbox_path=box, out_dir=a.out, now=now,
                                cfg3=cfg, model=model, source_label=a.source_label)
-                    print(f"run {r['run_id']}: tier {r['tier']}, review items {r['review_items']} (slice 2 alone: {r['slice2_review_items']}), "
+                    print(f"run {r['run_id']}: tier {r['tier']}, review items {r['review_items']} (slice 2 layer, with memory: {r['slice2_review_items']}), "
                           f"plan ops {r['ops3']}, memory {r['memory_status']}"
                           + ("" if model else " [offline: no ANTHROPIC_API_KEY, deterministic proposer, not AI]"))
                     print(f"run dir: {r['run_dir']}")
